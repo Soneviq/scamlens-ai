@@ -1,7 +1,7 @@
 // Asterisks delimit the phrases to highlight after the visitor reveals the walkthrough.
 export const scenarios = [
   {
-    title: 'Suspicious Bank SMS',
+    title: 'Bank Notification',
     sender: 'Alder Quay Bank',
     message:
       'A transfer of £840 is pending. If this wasn’t you, *confirm your login* at *alderquay-check.example* within *10 minutes* to stop it.',
@@ -14,7 +14,7 @@ export const scenarios = [
       'The sender name can be copied. This text alone cannot tell you whether a transfer exists.',
   },
   {
-    title: 'Fake Parcel Delivery',
+    title: 'Parcel Delivery',
     sender: 'Pinewing Parcel Co.',
     message:
       'Parcel PW-2819 could not be delivered. *Pay a £1.49 redelivery fee* at *pinewing-route.example/pay* by tonight or your item will be returned.',
@@ -27,7 +27,7 @@ export const scenarios = [
       'You may actually be expecting a parcel. That coincidence does not connect this message to your order.',
   },
   {
-    title: 'Fake Account Security Alert',
+    title: 'Account Security Alert',
     sender: 'Cloudmere Support',
     message:
       'New device signed in from Lisbon. To block access, *reply with the six-digit code* we just sent. *Do not close this chat* until we confirm.',
@@ -40,7 +40,7 @@ export const scenarios = [
       'A genuine code may have been triggered by someone else. It does not authenticate the person asking for it.',
   },
   {
-    title: 'Online Shopping Scam',
+    title: 'Online Shopping Offer',
     sender: 'Amberfinch Outlet',
     message:
       'Your headphones are reserved at *80% off*. Our checkout is down. *Pay by bank transfer* in the next 15 minutes. *Message us privately* for payment details.',
@@ -53,7 +53,7 @@ export const scenarios = [
     uncertainty: 'Discounts and outages can be genuine. Neither establishes who receives the money.',
   },
   {
-    title: 'Legitimate Appointment Reminder',
+    title: 'Appointment Reminder',
     sender: 'Willowmere Dental Studio',
     message:
       'Reminder: your check-up is on *Thursday at 10:30 am*. Please arrive five minutes early. *No reply is needed*. To reschedule, use the number on your appointment card.',
@@ -67,7 +67,7 @@ export const scenarios = [
       'No obvious warning signs does not mean the message is safe. The sender and the appointment cannot be verified from the wording alone.',
   },
   {
-    title: 'Ambiguous Message Requiring Verification',
+    title: 'Event Message',
     sender: 'Rowan · Larkhaven Events',
     message:
       'Hi, it’s Rowan. I’m *using a different number* today. Could you *confirm the venue for tomorrow* when you have a minute?',
