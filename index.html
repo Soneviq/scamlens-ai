@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScamLens AI | AI-Assisted Online Scam Detection Research</title>
+    <meta
+      name="description"
+      content="Explore how AI could help people recognise online scams. Try six fictional messages in an independent MBA Capstone research prototype."
+    />
+    <meta name="theme-color" content="#070d19" />
+    <link rel="canonical" href="https://soneviq.github.io/scamlens-ai/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ScamLens AI | AI-Assisted Online Scam Detection Research" />
+    <meta
+      property="og:description"
+      content="Explore how AI could help people recognise online scams. Try six fictional messages in an independent MBA Capstone research prototype."
+    />
+    <meta property="og:url" content="https://soneviq.github.io/scamlens-ai/" />
+    <meta
+      property="og:image"
+      content="https://soneviq.github.io/scamlens-ai/assets/images/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ScamLens AI — Think before you click. An illustrated message highlights signs of a possible scam."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/images/favicon.svg" />
+    <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/main.js" defer></script>
+    <script type="module" src="assets/js/demo.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"
+          ><img src="assets/images/logo.svg" width="188" height="39" alt="ScamLens AI"
+        /></a>
+        <nav aria-label="Main" id="navigation">
+          <a href="#home">Home</a><a href="#problem">The Problem</a><a href="#how">How It Works</a
+          ><a href="#demo">Interactive Demo</a><a href="#research">Research</a><a href="#about">About</a>
+        </nav>
+        <a href="#demo" class="button primary small"
+          >Try the Demo
+          <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#arrow" /></svg
+        ></a>
+        <button
+          id="menu"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#menu" /></svg>
+          <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#close" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="content">
+      <section id="home">
+        <div class="wrap hero">
+          <div class="copy">
+            <p class="label">MBA Capstone Research Project</p>
+            <h1>Think before<br /><span>you click.</span></h1>
+            <p class="question">Could AI help you recognise an online scam?</p>
+            <p class="summary">
+              ScamLens AI explores how artificial intelligence could help people understand suspicious
+              messages, recognise warning signs and make safer digital decisions.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#demo"
+                >Try the Interactive Demo
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#arrow" /></svg></a
+              ><a class="button" href="#research"
+                ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#book" /></svg>
+                Explore the Research</a
+              >
+            </div>
+          </div>
+          <figure>
+            <div class="frame">
+              <div class="mail panel">
+                <div class="sender">
+                  <span class="tile"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="assets/images/symbols.svg#mail" /></svg
+                  ></span>
+                  <div>
+                    <strong>Northbridge Bank</strong><small>alerts&#64;northbridge-secure.example</small>
+                  </div>
+                  <span class="time">9:41 AM</span>
+                </div>
+                <div class="sample">
+                  <strong>Unusual account activity</strong>
+                  <p>
+                    We detected a suspicious login attempt. Please <mark>verify your account</mark>
+                    <mark>immediately</mark> to avoid temporary suspension.
+                  </p>
+                  <span class="url"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="assets/images/symbols.svg#link" />
+                    </svg>
+                    northbridge-secure.example/verify</span
+                  >
+                </div>
+                <div class="findings">
+                  <div>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/images/symbols.svg#alert" />
+                    </svg>
+                    <div>
+                      <strong>Warning signs</strong>
+                      <p><span>Urgent language</span><span>Suspicious link</span></p>
+                    </div>
+                  </div>
+                  <div>
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/images/symbols.svg#shield" />
+                    </svg>
+                    <div>
+                      <strong>Suggested safe action</strong>
+                      <p>Open your banking app directly to check.</p>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="scan-again"
+                  aria-label="Replay illustrative scan"
+                  title="Replay illustrative scan"
+                >
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/images/symbols.svg#scan" />
+                  </svg>
+                </button>
+              </div>
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <figcaption><span></span> Illustrative Prototype</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="block" id="problem">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label">The Problem</p>
+            <h2>Would you recognise a scam?</h2>
+            <p>
+              A familiar sender name or a message that arrives at just the right moment can make a scam
+              feel genuine. What would make you pause?
+            </p>
+          </div>
+          <div class="grid thirds">
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#mail" /></svg
+              ></span>
+              <h3>Phishing Emails</h3>
+              <p>An email mimics a service you use to get your password.</p>
+              <blockquote>“Your mailbox is full. Sign in here to keep your emails.”</blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span>A sign-in request takes you to an unfamiliar address.</span>
+              </div>
+            </article>
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#sms" /></svg
+              ></span>
+              <h3>Fraudulent SMS Messages</h3>
+              <p>A text uses time pressure to rush you into paying.</p>
+              <blockquote>“Final notice! Pay your road toll by 5 pm.”</blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span>An unexpected deadline leaves little time to check.</span>
+              </div>
+            </article>
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#parcel" /></svg
+              ></span>
+              <h3>Fake Delivery Notifications</h3>
+              <p>A parcel delay becomes an excuse to ask for card details.</p>
+              <blockquote>“Delivery on hold. Pay £1.50 for a second attempt.”</blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span>A small fee appears without a matching order.</span>
+              </div>
+            </article>
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#bank" /></svg
+              ></span>
+              <h3>Banking Impersonation</h3>
+              <p>Someone posing as a bank employee asks you to move money.</p>
+              <blockquote>“Your funds are at risk. Transfer them to our safe account.”</blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span>You are asked to transfer money to protect it.</span>
+              </div>
+            </article>
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#social" /></svg
+              ></span>
+              <h3>Social Media Scams</h3>
+              <p>A compromised profile can make a request seem personal.</p>
+              <blockquote>“Can you send me the code you just received?”</blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span>A friend asks for a private login code.</span>
+              </div>
+            </article>
+            <article class="panel category">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#spark" /></svg
+              ></span>
+              <h3>AI-Generated Fraudulent Messages</h3>
+              <p>AI can help a scammer write convincingly in a familiar style.</p>
+              <blockquote>
+                “Great presentation today! Please send the team payroll file here.”
+              </blockquote>
+              <div class="tip">
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#alert" /></svg
+                ><span
+                  >A sensitive request bypasses the usual process. Polished writing cannot prove
+                  authorship.</span
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="how" class="block tint">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label">How It Works</p>
+            <h2>From uncertainty to a safer decision.</h2>
+            <p>The proposed product would guide you through four steps.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#sms" /></svg></span
+              ><small>Step 01</small>
+              <h3>Share a Message</h3>
+              <p>
+                Choose a suspicious message for review. In this demo, you select a fictional example.
+              </p>
+            </li>
+            <li>
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#scan" /></svg></span
+              ><small>Step 02</small>
+              <h3>Identify Warning Signs</h3>
+              <p>The system would look for pressure, unusual wording and suspicious requests.</p>
+            </li>
+            <li>
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#book" /></svg></span
+              ><small>Step 03</small>
+              <h3>Understand the Risk</h3>
+              <p>A plain-language explanation would connect each clue to a possible risk.</p>
+            </li>
+            <li>
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#shield" /></svg></span
+              ><small>Step 04</small>
+              <h3>Decide What to Do</h3>
+              <p>
+                Consider practical suggestions, verify the sender independently and decide how to
+                respond.
+              </p>
+            </li>
+          </ol>
+          <p class="note">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#info" /></svg
+            ><span
+              >AI can miss a scam or flag a genuine message. You know the context and make the final
+              decision.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section class="block" id="demo">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label">Interactive Demo</p>
+            <h2>Can you spot the scam?</h2>
+            <p>Choose a fictional message, make your call and compare it with the walkthrough.</p>
+          </div>
+          <noscript>Enable JavaScript to try the six examples.</noscript>
+          <div class="workbench panel" hidden>
+            <aside aria-label="Scenarios">
+              <div class="between">
+                <h3>Examples</h3>
+                <small id="count"></small>
+              </div>
+              <div id="progress"></div>
+              <button id="picker" aria-controls="examples" aria-expanded="false">
+                Choose an example
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#down" /></svg>
+              </button>
+              <div id="examples"></div>
+            </aside>
+            <div class="review">
+              <div class="between">
+                <span class="kicker" id="number"></span
+                ><button class="reset">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/images/symbols.svg#reset" />
+                  </svg>
+                  Reset Demo
+                </button>
+              </div>
+              <h3 id="scenario" tabindex="-1"></h3>
+              <div id="message">
+                <div class="sender">
+                  <span class="tile"
+                    ><svg class="icon" aria-hidden="true">
+                      <use href="assets/images/symbols.svg#sms" /></svg></span
+                  ><strong id="from"></strong>
+                </div>
+                <p id="text"></p>
+              </div>
+              <fieldset>
+                <legend>What do you think?</legend>
+                <div class="choices">
+                  <label><input autocomplete="off" type="radio" name="opinion" />Looks legitimate</label>
+                  <label><input autocomplete="off" type="radio" name="opinion" />Looks suspicious</label>
+                  <label><input autocomplete="off" type="radio" name="opinion" />I am not sure</label>
+                </div>
+              </fieldset>
+              <button class="button primary" id="reveal" disabled>
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#scan" /></svg>
+                <span>Reveal Analysis</span>
+              </button>
+              <div id="analysis" hidden>
+                <h4 id="verdict" tabindex="-1"></h4>
+                <dl></dl>
+                <button class="button primary" id="next">
+                  Try Another Example
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/images/symbols.svg#arrow" />
+                  </svg>
+                </button>
+              </div>
+              <span role="status" class="sr" id="status"></span>
+            </div>
+          </div>
+          <p class="note">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#info" /></svg
+            ><span
+              >This interactive demo uses predefined examples to illustrate the proposed product
+              experience. It does not perform live AI analysis or provide a guarantee of safety.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section class="block tint">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label">Product Concept</p>
+            <h2>What could ScamLens AI do?</h2>
+          </div>
+          <div class="grid thirds">
+            <article class="panel">
+              <div class="kicker">Demonstrated</div>
+              <h3>Guided decisions</h3>
+              <p>
+                Fixed examples highlight suspicious requests, explain risks in plain language and suggest
+                verification steps. You control the decision. Your choices stay in memory only while you
+                explore.
+              </p>
+            </article>
+            <article class="panel">
+              <div class="kicker">Proposed</div>
+              <h3>Message risk analysis</h3>
+              <p>
+                A future tool could review a message you choose, flag unusual requests and tailor
+                explanations to your situation. A privacy-conscious design would minimise the information
+                it needs.
+              </p>
+            </article>
+            <article class="panel">
+              <div class="kicker">Needs validation</div>
+              <h3>Reliable advice across languages</h3>
+              <p>
+                Future multilingual support would need testing across languages and contexts. Accuracy,
+                missed threats, false alarms and privacy safeguards all need evaluation. No production
+                model exists.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="block">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label">Academic Research</p>
+            <h2>Research behind ScamLens AI</h2>
+            <p>
+              How do people recognise online scams, and could AI-assisted explanations help them make
+              safer decisions?
+            </p>
+          </div>
+          <p class="badge">Research in progress</p>
+          <div class="grid halves">
+            <article class="panel">
+              <h3>
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/images/symbols.svg#target" />
+                </svg>
+                Research objectives
+              </h3>
+              <ul>
+                <li>Understand how people identify suspicious messages.</li>
+                <li>Identify difficulties in recognising online fraud.</li>
+                <li>Explore trust in AI-generated recommendations.</li>
+                <li>Understand privacy expectations.</li>
+                <li>Evaluate potential product features.</li>
+                <li>Explore willingness to pay.</li>
+                <li>Assess technical feasibility and business viability.</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <h3>
+                <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#list" /></svg>
+                Planned methodology
+              </h3>
+              <ul>
+                <li>10 individual written interviews.</li>
+                <li>
+                  Two forms of MBA student-community engagement, including a separate discussion of the
+                  prototype.
+                </li>
+                <li>One business-model brainstorming session with five participants.</li>
+                <li>A supplementary public survey distributed exclusively through LinkedIn.</li>
+                <li>Secondary research using credible public sources.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="discussion">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#sms" /></svg>
+            <div>
+              <h3>For the student-community discussion</h3>
+              <p>
+                Which explanation changed your mind, if any? What would you want to check before trusting
+                that advice? Discuss these questions with your group away from this site.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="block tint">
+        <div class="wrap bio">
+          <div>
+            <p class="label">About the Researcher</p>
+            <h2>Dionysis Karamitopoulos</h2>
+            <p class="role">Information Security &amp; GRC Specialist</p>
+            <p>MBA Candidate<br />AI Program Management MBA Capstone</p>
+          </div>
+          <div>
+            <p>
+              Dionysis Karamitopoulos is an information security professional with experience in
+              cybersecurity governance, risk management, identity and access management, security
+              architecture and regulatory compliance.
+            </p>
+            <p>
+              His research focuses on the intersection of artificial intelligence, cybersecurity and
+              human decision-making.
+            </p>
+            <p>
+              ScamLens AI is an independent academic research initiative developed as part of his MBA
+              Capstone Project.
+            </p>
+            <a class="inline" href="privacy.html"
+              ><svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#lock" /></svg>
+              Privacy and responsible AI
+              <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="between">
+          <a class="brand" href="#home"
+            ><img src="assets/images/logo.svg" width="188" height="39" alt="ScamLens AI"
+          /></a>
+          <nav aria-label="Footer">
+            <a href="#home">Home</a><a href="#demo">Interactive Demo</a><a href="#research">Research</a
+            ><a href="privacy.html">Privacy</a
+            ><a href="https://github.com/Soneviq/scamlens-ai"
+              >GitHub Repository
+              <svg class="icon" aria-hidden="true"><use href="assets/images/symbols.svg#external" /></svg
+            ></a>
+          </nav>
+        </div>
+        <strong>Think before you click.</strong>
+        <p>Independent MBA Capstone Research Project.<br />Researcher: Dionysis Karamitopoulos</p>
+        <div class="fineprint">
+          <span>© 2026 Dionysis Karamitopoulos. All rights reserved.</span
+          ><span
+            >ScamLens AI is an academic research prototype. It is not a production cybersecurity
+            service.</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

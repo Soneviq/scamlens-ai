@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48"><title>ScamLens AI</title>
+<defs>
+<linearGradient id="blue" x1="0" y1="1" x2="0.76" y2="0"><stop stop-color="#306bff"/><stop offset="1" stop-color="#27e2ff"/></linearGradient>
+</defs>
+<g stroke="url(#blue)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M22 46C9 39 3 31 3 17V8L22 2l19 6v9q0 7-3 13M34 36l-6-6"/>
+<circle cx="22" cy="21" r="10"/>
+</g>
+<path fill="#48dcff" d="M22 14q.7 6.3 7 7-6.3.7-7 7-.7-6.3-7-7 6.3-.7 7-7"/>
+<path stroke="#389fff" stroke-width="4.3" stroke-linecap="round" d="M29 29l13 13"/>
+<text x="54" y="33" fill="#f7fbff" font-family="Arial,sans-serif" font-size="29" font-weight="bold" letter-spacing="-1">ScamLens <tspan fill="#42caff">AI</tspan></text></svg>
