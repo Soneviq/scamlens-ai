@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Payment verification experiment | ScamLens AI</title>
+    <link rel="icon" href="../../assets/images/favicon.svg" />
+    <link rel="preload" as="font" href="inter-greek.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../../assets/css/styles.css" />
+    <link rel="stylesheet" href="experiment.css" />
+    <script type="module" src="experiment.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <img src="../../assets/images/logo.svg" width="172" height="36" alt="ScamLens AI" />
+        <div class="switch" role="group" id="languages" aria-label="Language">
+          <button lang="en" aria-label="EN English" aria-pressed="true">EN</button>
+          <button lang="el" aria-label="ΕΛ Ελληνικά" aria-pressed="false">ΕΛ</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <noscript>Enable JavaScript for this fictional walkthrough.</noscript>
+      <p class="label" id="phase"></p>
+      <h1 id="headline"></h1>
+      <p id="premise"></p>
+      <div id="options" class="switch" role="group">
+        <button>
+          <svg class="icon" aria-hidden="true"><use href="../../assets/images/symbols.svg#parcel" /></svg
+          ><span></span>
+        </button>
+        <button>
+          <svg class="icon" aria-hidden="true"><use href="../../assets/images/symbols.svg#social" /></svg
+          ><span></span>
+        </button>
+        <button>
+          <svg class="icon" aria-hidden="true"><use href="../../assets/images/symbols.svg#reset" /></svg
+          ><span></span>
+        </button>
+      </div>
+      <div class="panel comparison" aria-live="polite">
+        <section>
+          <h2 class="kicker" id="expected"></h2>
+          <p id="context"></p>
+          <div class="bubble">
+            <div class="sender">
+              <span class="tile"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="../../assets/images/symbols.svg#sms" /></svg
+              ></span>
+              <div><strong id="sender"></strong><small id="fiction"></small></div>
+            </div>
+            <blockquote><span id="opening"></span> <mark id="request"></mark></blockquote>
+          </div>
+        </section>
+        <section>
+          <h2 id="unknown">
+            <svg class="icon" aria-hidden="true">
+              <use href="../../assets/images/symbols.svg#alert" /></svg
+            ><span></span>
+          </h2>
+          <p id="gap"></p>
+          <button id="show" class="button primary" aria-expanded="false" aria-controls="step">
+            <span></span
+            ><svg class="icon" aria-hidden="true">
+              <use href="../../assets/images/symbols.svg#down" />
+            </svg>
+          </button>
+          <div id="step" hidden>
+            <h3 id="verify">
+              <svg class="icon" aria-hidden="true">
+                <use href="../../assets/images/symbols.svg#shield" /></svg
+              ><span></span>
+            </h3>
+            <p id="action"></p>
+          </div>
+        </section>
+      </div>
+      <p class="note">
+        <svg class="icon" aria-hidden="true"><use href="../../assets/images/symbols.svg#info" /></svg
+        ><span id="limits"></span>
+      </p>
+    </main>
+  </body>
+</html>
