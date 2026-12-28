@@ -34,12 +34,53 @@ class ScoringTests(unittest.TestCase):
                 ("exception", PAYMENT), (None, PAYMENT), ([], CONTROL),
                 (PAYMENT, PAYMENT), (CONTROL, CONTROL)]
         errors, metrics = measure(rows, echo)
-        self.assertEqual(errors, Errors(1, 1, 1, 3))
+        self.assertEqual(errors, Errors(1, 1, 1, 3, 2, 2))
+        self.assertEqual(metrics["adjusted_false_negatives"], 3)
+        self.assertEqual(metrics["adjusted_false_positives"], 3)
         self.assertEqual(metrics["total_errors"], 6)
         self.assertEqual(metrics["cases"], 8)
         self.assertGreater(metrics["total_latency_ns"], 0)
         self.assertGreaterEqual(metrics["median_latency_ns"], 0)
         self.assertTrue(metrics["peak_python_bytes"] is None or metrics["peak_python_bytes"] > 0)
+
+    def test_unresolved_control_blocks_apparent_gain(self):
+        candidate = Errors()
+        candidate.observe(CONTROL, ABSTAIN)
+        self.assertEqual(decision(Errors(false_negatives=4), candidate),
+                         "stop_insufficient_improvement")
+
+    def test_invalid_payment_blocks_apparent_gain(self):
+        candidate = Errors()
+        candidate.observe(PAYMENT, None)
+        self.assertEqual(decision(Errors(false_positives=4), candidate),
+                         "stop_insufficient_improvement")
+
+    def test_exact_gain_with_unresolved_payment(self):
+        candidate = Errors()
+        candidate.observe(PAYMENT, ABSTAIN)
+        self.assertEqual(decision(Errors(false_negatives=4), candidate),
+                         "technical_threshold_met")
+
+    def test_raw_regression_still_blocks(self):
+        for truth, wrong in ((CONTROL, PAYMENT), (PAYMENT, CONTROL)):
+            base, candidate = Errors(), Errors()
+            for _ in range(4):
+                base.observe(truth, ABSTAIN)
+            candidate.observe(truth, wrong)
+            self.assertEqual(decision(base, candidate), "stop_insufficient_improvement")
+
+    def test_missing_direction_blocks_decision(self):
+        with self.assertRaises(ProtocolError):
+            decision(Errors(4), Errors(abstentions=1))
+        with self.assertRaises(ProtocolError):
+            decision(Errors(invalid_outputs=1))
+
+    def test_two_unresolved_cases_stop_without_double_counting(self):
+        base = Errors()
+        base.observe(CONTROL, None)
+        base.observe(PAYMENT, ABSTAIN)
+        self.assertEqual(base.total, 2)
+        self.assertEqual(decision(base), "stop_baseline_sufficient")
 
     def test_ties(self):
         scores = {"keyword": Errors(0, 3), "verb": Errors(1, 2), "contextual": Errors(1, 2)}
@@ -52,8 +93,8 @@ class ScoringTests(unittest.TestCase):
             self.assertEqual(decision(Errors(n)), "stop_baseline_sufficient")
         self.assertEqual(decision(Errors(3)), "one_frozen_model_permitted")
         self.assertEqual(decision(Errors(2, 1), Errors()), "technical_threshold_met")
-        for counts in (Errors(3), Errors(0, 3), Errors(2, 2), Errors(2, 1, 1), Errors(1, 2, 0, 1)):
-            self.assertEqual(decision(Errors(2, 2, 1, 1), counts), "stop_insufficient_improvement")
+        for counts in (Errors(3), Errors(0, 3), Errors(2, 2), Errors(2, 1, 1, 0, 1, 0), Errors(1, 2, 0, 1, 0, 1)):
+            self.assertEqual(decision(Errors(2, 2, 1, 1, 1, 1), counts), "stop_insufficient_improvement")
 
 
 class ValidationTests(unittest.TestCase):

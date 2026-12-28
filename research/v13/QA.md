@@ -43,3 +43,11 @@ The prior local participant regression script was also rerun at the project subd
 ## Remaining checks
 
 Automated checks cannot establish WCAG conformance. Manual screen reader review, native Greek copy review, physical devices, other browser engines and user comprehension remain open. No assessment of inference latency, memory on target devices or error rates from reviewed cases is available. The future local adapter and its operational isolation remain untested.
+
+## Directional scoring regression check
+
+Python 3.12.16, from research/v13, after the scoring revision:
+
+- `python -B -m unittest -v` passed 17 tests. Six added tests cover unresolved controls, invalid payment predictions, an exact three-error gain, raw regressions hidden by adjusted counts, missing attribution and the two-error stop.
+- `python -B evaluate.py .` exited with code 2 and no metrics when private material was absent.
+- All new checks use constructed counters or dummy values. No independent dataset or model was evaluated. The browser results above are from the earlier run.

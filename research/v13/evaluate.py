@@ -108,9 +108,27 @@ class Errors:
     abstentions: int = 0
     invalid_outputs: int = 0
 
+    # A second view of abstentions and invalid outputs, never extra errors.
+    unresolved_payments: int = 0
+    unresolved_controls: int = 0
+
     @property
     def total(self):
-        return sum(asdict(self).values())
+        return self.false_positives + self.false_negatives + self.abstentions + self.invalid_outputs
+
+    @property
+    def adjusted_fn(self):
+        return self.false_negatives + self.unresolved_payments
+
+    @property
+    def adjusted_fp(self):
+        return self.false_positives + self.unresolved_controls
+
+    def validate(self):
+        require(all(type(n) is int and n >= 0 for n in asdict(self).values())
+                and self.unresolved_payments + self.unresolved_controls
+                == self.abstentions + self.invalid_outputs,
+                "Inconsistent directional error counts")
 
     def observe(self, truth, output):
         require(truth in (PAYMENT, CONTROL), "Invalid reference label")
@@ -118,11 +136,17 @@ class Errors:
             self.invalid_outputs += 1
         elif output == ABSTAIN:
             self.abstentions += 1
-        elif truth != output:
-            if output == PAYMENT:
-                self.false_positives += 1
-            else:
-                self.false_negatives += 1
+        else:
+            if truth != output:
+                if output == PAYMENT:
+                    self.false_positives += 1
+                else:
+                    self.false_negatives += 1
+            return
+        if truth == PAYMENT:
+            self.unresolved_payments += 1
+        else:
+            self.unresolved_controls += 1
 
 
 def measure(rows, predict):
@@ -145,7 +169,10 @@ def measure(rows, predict):
     finally:
         if trace:
             tracemalloc.stop()
+    errors.validate()
     return errors, {
+        "adjusted_false_positives": errors.adjusted_fp,
+        "adjusted_false_negatives": errors.adjusted_fn,
         **asdict(errors), "total_errors": errors.total, "cases": len(rows),
         "median_latency_ns": statistics.median(durations),
         "total_latency_ns": sum(durations), "peak_python_bytes": peak,
@@ -158,13 +185,17 @@ def strongest(scores):
 
 
 def decision(best, candidate=None):
+    best.validate()
     if best.total <= 2:
         return "stop_baseline_sufficient"
     if candidate is None:
         return "one_frozen_model_permitted"
+    candidate.validate()
     if (best.total - candidate.total >= 3
             and candidate.false_positives <= best.false_positives
-            and candidate.false_negatives <= best.false_negatives):
+            and candidate.false_negatives <= best.false_negatives
+            and candidate.adjusted_fp <= best.adjusted_fp
+            and candidate.adjusted_fn <= best.adjusted_fn):
         return "technical_threshold_met"
     return "stop_insufficient_improvement"
 

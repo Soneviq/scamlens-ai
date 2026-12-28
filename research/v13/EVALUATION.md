@@ -56,9 +56,11 @@ Each predictor returns exactly one of `payment`, `control` or `abstain`. One mes
 
 Total errors = FP + FN + abstentions + invalid outputs. Rank by fewest total errors, then fewer FN, then fewer FP. Exact ties favour contextual, verb, then keyword in that fixed order. The tie rule is a proposed design choice. Keep every baseline's counts.
 
+For each method, also split abstentions and invalid outputs by the reference label. Adjusted FN = raw FN + unresolved payments. Adjusted FP = raw FP + unresolved controls. These are conservative screening counts. An unresolved control is still reported separately from an actual false alarm. Do not add these counts to the total again. Incomplete attribution blocks scoring.
+
 1. **0–2 total errors** for the strongest baseline → stop. No candidate loading.
 2. **3 or more** → permit only one frozen local model, assuming privacy, resource and freeze checks pass. No model is required. If unavailable, record comparison pending.
-3. **Continue technical investigation only** if the candidate makes at least three fewer total errors with FP and FN each no higher than the strongest baseline. Otherwise stop. A pass cannot authorise deployment, establish a commercial case or prove safety.
+3. **Continue technical investigation only** if the candidate makes at least three fewer total errors with raw FP, raw FN, adjusted FP and adjusted FN each no higher than the strongest baseline. Otherwise stop. A pass cannot authorise deployment, establish a commercial case or prove safety.
 
 Use the same 40 cases for comparison. Selecting the best of three on a small balanced set introduces selection effects. Differences of a few cases do not establish population accuracy or statistical significance.
 
