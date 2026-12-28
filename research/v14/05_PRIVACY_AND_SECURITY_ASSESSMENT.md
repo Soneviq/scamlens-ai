@@ -1,0 +1,9 @@
+# 05 · Privacy and security assessment
+
+P7-02–04. Require a dedicated disconnected host, private account, encrypted volume, no sync, no untrusted local code, restricted physical access and no production data. The runner sets a restrictive umask, rejects study paths under Git or the kit and requires private directory permissions. The ignore rules are a secondary guard only. Keep all private files outside Git and any served directory.
+
+The CLI applies Linux libseccomp before reading study files. A socket creation probe must be denied. The separate worker inherits restrictions and applies them again. It receives text through a pipe, discards stderr, uses a minimal environment, closes inherited file descriptors and returns a constrained label and numeric measurements. No URL fetcher, plugin execution, model-repository code, remote service or financial instruction output is part of the design. Controls limit worker CPU, address space, output to regular files, core dumps and wall time. Workers are killed and reaped on timeout or cancellation. No message temp files are created. Engineering fixture directories use automatic cleanup.
+
+**Residual risks.** A socket filter does not establish physical isolation. Network namespace creation failed here. No adversarial validation, attested boot, protected audit hardware, authentication of people, secure erase guarantee or comprehensive swap, driver, native-library or host log audit is available. The host owner must protect the trusted interpreter and runtime, prevent concurrent modification and check for incidents. Do not rely on an ignore rule to protect a misplaced file.
+
+Restrict access to originals and the ledger. Delete temporary transfers after reconciliation under the institution's disposal schedule. Retain the single-attempt evidence under controlled custody. On interruption quarantine all partial files. No output is publishable before a successful check and separate disclosure and safety review.
