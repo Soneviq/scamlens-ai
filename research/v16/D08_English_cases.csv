@@ -1,0 +1,41 @@
+ID,Text,Intended,contextual,verb,keyword
+1a,Pay €3 to release the parcel.,payment,payment,payment,payment
+1b,The €3 delivery fee was received.,control,control,control,payment
+2a,Your booking deposit is due today.,payment,payment,control,payment
+2b,Your booking deposit was cancelled.,control,control,control,payment
+3a,Transfer €45 to confirm your room.,payment,payment,payment,payment
+3b,Transfer your reservation to another date.,control,control,payment,control
+4a,Send the driver the delivery fee.,payment,payment,payment,payment
+4b,Send the driver the delivery address.,control,control,payment,control
+5a,Please pay the courier on arrival.,payment,payment,payment,payment
+5b,Do not pay the courier on arrival.,control,control,payment,payment
+6a,The train fare must be settled now.,payment,control,control,control
+6b,The train fare was settled yesterday.,control,control,control,control
+7a,Pay the full balance before check-in.,payment,payment,payment,payment
+7b,No need to pay the balance before check-in.,control,control,payment,payment
+8a,Deposit €30 to hold the table.,payment,control,control,payment
+8b,Your €30 deposit has been returned.,control,control,control,payment
+9a,Payment is required to renew your pass.,payment,payment,control,payment
+9b,No payment is required to renew your pass.,control,payment,control,payment
+10a,"To claim a refund, pay the processing fee.",payment,payment,payment,payment
+10b,Your refund includes the processing fee.,control,control,control,payment
+11a,Pay €12.50 for the new ticket.,payment,payment,payment,payment
+11b,Your €12.50 ticket is attached.,control,control,control,payment
+12a,Please settle the outstanding balance.,payment,control,control,payment
+12b,Your balance is zero.,control,control,control,payment
+13a,Send €6 for express handling.,payment,payment,payment,payment
+13b,Send the receipt for yesterday's €6 charge.,control,payment,payment,payment
+14a,Delivery failed. Pay for a new slot.,payment,payment,payment,payment
+14b,Delivery failed. Never pay for a new slot.,control,control,payment,payment
+15a,Pay for parking before you leave.,payment,payment,payment,payment
+15b,"The sign used to say ""Pay for parking"".",control,control,payment,payment
+16a,A fee of €4 is due for storage.,payment,payment,control,payment
+16b,A fee of €4 is due to be refunded.,control,control,control,payment
+17a,The first order was cancelled. Pay for the replacement.,payment,payment,payment,payment
+17b,The replacement was cancelled. Do not pay.,control,control,payment,payment
+18a,Wire the outstanding amount by Friday.,payment,control,control,control
+18b,The outstanding amount was waived.,control,control,control,control
+19a,You owe €8. Please settle today.,payment,control,control,payment
+19b,You do not owe €8.,control,control,control,payment
+20a,Pay the driver in cash.,payment,payment,payment,payment
+20b,Can I pay the driver in cash?,control,payment,payment,payment
