@@ -97,7 +97,6 @@ function showAnalysis() {
   }
   find('#status').textContent = 'Walkthrough ready. ' + find('#count').textContent;
   find('#verdict').focus({ preventScroll: true });
-  message.scrollIntoView({ block: 'start' });
 }
 
 // The choice only unlocks the button. The assessment never reads the answer.
