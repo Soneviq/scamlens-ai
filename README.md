@@ -6,21 +6,19 @@ An independent AI Program Management MBA Capstone research project by Dionysis K
 
 ![ScamLens AI prototype showing a fictional email and its warning signs](assets/images/og-image.png)
 
-## Academic purpose
+## Final Capstone recommendation
 
-The project investigates how people recognise online scams and whether AI-assisted explanations could support safer decisions. It explores barriers to recognising fraud, trust, privacy expectations, product features, willingness to pay, technical feasibility and business viability.
+**INVEST NARROWLY.** Reserve at most **eight combined staff hours at an assumed €40 per hour, capped at €320**, to review one wording decision. When should a Greek delivery message prompt a question about verifying a fee? This is a planning estimate. No spending is confirmed.
 
-**Research in progress.** The site describes the research plan and makes no claims about study outcomes.
+The original research protocol favoured delay. The final recommendation makes a limited exception only if the product owner still faces that decision and two Greek readers are available within the cap. Otherwise, defer the review. The proposal excludes production development, a live pilot and deployment. AI assistance remains a product concept.
 
-### Planned methods
+Allow two hours to prepare fictional Greek examples, two hours per reader for independent review and two hours to compare judgments. Retain a question for possible later testing only when both readers identify a payment request and agree the wording assumes no debt. Where they disagree, use only the general checklist. Remove wording that implies a debt or encourages payment. Stop at the cap and record unresolved cases.
 
-- 10 individual written interviews
-- Two forms of MBA student-community engagement, including a separate prototype discussion
-- One business-model brainstorming session with five participants
-- A supplementary public survey distributed exclusively through LinkedIn
-- Secondary research using credible public sources
+## Technical assessment and prototypes
 
-The site offers discussion prompts. Survey distribution and discussion take place separately from the website.
+The [D08 exercise and results](research/v16/README.md) cover 40 AI-assisted fictional English messages. Three deterministic rules illustrate the trade-off between missed requests and false alerts. The exercise provides no independent validation, participant findings, Greek accuracy estimate or trained AI result.
+
+The original participant website preserves the study materials and methodology as presented during research. Its research status describes that stage of the project. The separate [English and Greek experiment](research/v13/index.html) illustrates independent verification and uncertainty with fixed examples. Neither prototype measures changes in behaviour.
 
 ## Product concept and demo
 
@@ -58,7 +56,7 @@ With Python 3 installed, run the following from the parent directory of the `sca
 python3 -m http.server 3000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:3000/scamlens-ai/` in a modern browser. Use HTTP so module imports and external SVG symbols load correctly. Stop the server with Ctrl+C.
+Open `http://127.0.0.1:3000/scamlens-ai/` in a modern browser. Use HTTP so module imports and external SVG symbols load correctly. The separate walkthrough is available at `/scamlens-ai/research/v13/` on the same local server. Stop the server with Ctrl+C.
 
 ### Verification checklist
 
@@ -67,15 +65,5 @@ Open `http://127.0.0.1:3000/scamlens-ai/` in a modern browser. Use HTTP so modul
 3. Check highlights, four explanations, progress, next example and reset, including cancellation during a scan.
 4. Check for overflow at 320, 375, 390, 768, 1024, 1366, 1440, 1920 and 2560 CSS pixels.
 5. Check browser developer tools for errors, missing assets, network requests during the demo and stored data.
-
-## GitHub Pages deployment
-
-The expected public address is `https://soneviq.github.io/scamlens-ai/`. Runtime asset paths are relative. Canonical and social metadata use the intended public address.
-
-Only after the project owner approves publication:
-
-1. Review and merge the approved changes into `main`. If Pages already publishes from that branch, merging can trigger publication immediately.
-2. In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save if this source is not already configured.
-3. Wait for the Pages deployment to succeed. Check the home and privacy pages at the project URL, load the social image directly and repeat the demo checks.
 
 © 2026 Dionysis Karamitopoulos. All rights reserved. The bundled Inter font is covered by its [own licence](assets/fonts/Inter-OFL.txt).

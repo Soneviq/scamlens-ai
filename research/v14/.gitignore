@@ -1,8 +1,0 @@
-__pycache__/
-private/
-*.gguf
-*.bundle
-*.json
-*.csv
-*.attempt
-*.zip
