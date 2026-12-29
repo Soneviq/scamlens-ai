@@ -748,6 +748,10 @@ aside {
   line-height: 1.85;
   margin-top: 12px;
 }
+#message.scanning {
+  margin-bottom: 24px;
+  overflow: hidden;
+}
 #message.scanning:after {
   animation: pass 0.85s ease-in-out;
 }
