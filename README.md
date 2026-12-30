@@ -14,11 +14,22 @@ The original research protocol favoured delay. The final recommendation makes a 
 
 Allow two hours to prepare fictional Greek examples, two hours per reader for independent review and two hours to compare judgments. Retain a question for possible later testing only when both readers identify a payment request and agree the wording assumes no debt. Where they disagree, use only the general checklist. Remove wording that implies a debt or encourages payment. Stop at the cap and record unresolved cases.
 
+## Research methodology (Capstone v17)
+
+The study included 10 written interviews with follow-up questions, two Tally surveys and one five-person business-model discussion. The counts describe participation in each activity and may overlap.
+
+A post in the Udacity MBA community and six private invitations produced no documented student research replies. A mentor supported using external participants and documenting this constraint. The planned student walkthrough did not take place. The two surveys do not establish two separate forms of student engagement.
+
+- The first survey, shared on LinkedIn, received nine responses. Six respondents would consider only a free version.
+- The second survey presented a fictional £1.49 delivery fee and a prewritten English tip. Both respondents kept their original choice and confidence rating. One still chose to open the link. One respondent found the tip confusing. One reported a prior interview. Neither identified as a Udacity MBA student.
+
+These two responses suggest reviewing the clarity of the first instruction. They cannot establish safer behaviour, validate Greek wording or satisfy the original walkthrough threshold. The proposed spending cap remains unchanged. The public repository excludes individual responses, interview records and participant screenshots.
+
 ## Technical assessment and prototypes
 
 The [D08 exercise and results](research/v16/README.md) cover 40 AI-assisted fictional English messages. Three deterministic rules illustrate the trade-off between missed requests and false alerts. The exercise provides no independent validation, participant findings, Greek accuracy estimate or trained AI result.
 
-The original participant website preserves the study materials and methodology as presented during research. Its research status describes that stage of the project. The separate [English and Greek experiment](research/v13/index.html) illustrates independent verification and uncertainty with fixed examples. Neither prototype measures changes in behaviour.
+The public website summarises the research as of 30 December 2026. Its six original walkthrough scenarios are unchanged. The separate [English and Greek experiment](research/v13/index.html) illustrates independent verification and uncertainty with fixed examples. Neither prototype measures changes in behaviour.
 
 ## Product concept and demo
 
@@ -34,7 +45,7 @@ Static HTML, CSS and vanilla JavaScript. No build, server-side application, exte
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Prototype, research plan and researcher profile |
+| `index.html` | Prototype, research summary and researcher profile |
 | `privacy.html` | Privacy and responsible AI information |
 | `assets/css/styles.css` | Responsive layout, focus states and reduced motion |
 | `assets/js/main.js` | Navigation and illustrative scan replay |
